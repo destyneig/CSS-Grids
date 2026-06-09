@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #container {
+            display: grid;
+            grid-template-rows: 200px 800px 200px;
+        }
+        header {
+            border: 5px solid cadetblue;
+        }
+        #content_area {
+            border:5px solid coral;
+            display: grid;
+            grid-template-columns: 1fr 0.5fr;
+        }
+        main {
+            border: 5px dashed blue;
+        }
+        aside {
+            border: 5px dashed maroon;
+        }
+        footer {
+            border: 5px solid purple;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <header>
+            <h2>Header & Nav</h2>
+        </header>
+        <div id="content_area">
+            <main>
+                <h2>Main Content</h2>
+            </main>
+            <aside>
+                <h2>Side Content</h2>
+            </aside>
+        </div>
+        <footer>
+            <h2>Footer</h2>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+    <div style="background-color: lavender; display: inline-block; margin-right: -5px;">Div 1</div>
+    <div style="background-color: cadetblue; display: inline-block;">Div 2
+        <p>text</p>
+    </div>
+    </div>
+   
+    <br>
+   
+    <!--First Grid-->
+    
+    <div style="display: grid; grid-template-columns: 100px 100px;">
+        <div style="background-color: lavender;">Div 1</div>
+        <div style="background-color: cadetblue;">Div 2
+            <p>text</p>
+        </div>
+    </div>
+
+    <br>
+
+    <!--Second Grid-->
+
+    <div style="display: grid; grid-template-columns: 100px 100px;">
+        <div style="background-color: lavender;">Div 1</div>
+        <div div style="background-color: cadetblue;">Div 2</div>
+        <div style="background-color: rgb(213, 175, 238);">Div 3</div>
+        <div div style="background-color: rgb(52, 89, 158);">Div 4</div>
+    </div>
+
+    <br>
+
+    <!--Third Grid-->
+
+    <div style="display: grid; grid-template-columns: 100px 1fr 2fr;"> 
+        <!--fr stands for fraction: 1fr takes up all the remaining space-->
+        <div style="background-color: lavender;">Div 1</div>
+        <div style="background-color: cadetblue;">Div 2</div>
+        <div style="background-color: rgb(213, 175, 238);">Div 3</div>
+    </div>
+    
+    <br>
+    <!--Fourth Grid -->
+
+
+    <div style="display: grid; grid-template-columns: 100px 1fr 2fr; column-gap: 20px; row-gap: 20px;"> 
+        <div style="background-color: lavender;">Div 1</div>
+        <div style="background-color: cadetblue;">Div 2</div>
+        <div style="background-color: rgb(213, 175, 238);">Div 3</div>
+        <div style="background-color: rgb(36, 36, 112);">Div 4</div>
+        <div style="background-color: rgb(109, 234, 238);">Div 5</div>
+        <div style="background-color: rgb(41, 9, 62);">Div 6</div>
+    </div>
+</html>

@@ -1,0 +1,82 @@
+body {
+    background-color: black;
+    padding-left: 10px;
+    padding-top: 10px;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.video_grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 16px;
+    row-gap: 34px;
+}
+
+.thumbnail {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+.channel_icon_video_info_grid {
+    display: grid;
+    grid-template-columns: 75px 1fr;
+    column-gap: 10px;
+}
+
+.channel_icon {
+    width: 60%;
+    border-radius: 50%;
+}
+
+.video-title {
+    margin-top: 0;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    margin-bottom: 5px;
+}
+
+.video_owner, .video_stats {
+    font-size: 12px;
+    color:#606060;
+}
+
+
+
+/* Using media queries to decided number of cards to be displayed based on browser's
+ inner width*/
+
+ /*Up to 500px, display only 1 card*/
+
+ @media(max-width:500px) {
+    .video_grid {
+        grid-template-columns: 1fr;
+    }
+ }
+
+ @media(min-width:501px) and (max-width:900px) {
+    .video_grid {
+        grid-template-columns: 1fr 1fr;
+    }
+ }
+
+ /*3 cards*/
+ @media(min-width:401px) and (max-width:800px) {
+    .video_grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+ }
+ /*4 cards*/
+@media(min-width:601px) and (max-width:900px) {
+    .video_grid {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+ }
+ 
